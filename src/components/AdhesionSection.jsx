@@ -156,13 +156,25 @@ export default function AdhesionSection() {
               />
             </div>
 
-            <button
-              type="submit"
-              className="w-full inline-flex items-center justify-center gap-2 py-3.5 bg-[#0468B1] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#004E8A] transition-colors cursor-pointer"
-            >
-              <span>Envoyer la demande</span>
-              <ArrowRight className="w-4 h-4" />
-            </button>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <button
+                type="submit"
+                className="flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-4 bg-[#0468B1] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#004E8A] transition-colors cursor-pointer"
+              >
+                <span>Envoyer par courriel</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+              <a
+                href={`https://wa.me/22376600578?text=${encodeURIComponent(
+                  `Bonjour l'AJMG, je souhaite déposer une demande (${form.type}). Nom : ${form.fullName || "..."} | Tél : ${form.phone || "..."}. ${form.message || ""}`
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 py-3.5 px-5 bg-[#128C7E] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#0E7367] transition-colors"
+              >
+                <span>WhatsApp</span>
+              </a>
+            </div>
 
             {sent && (
               <p className="text-xs font-semibold text-[#0468B1] bg-white p-3 border border-[#0468B1]/30">

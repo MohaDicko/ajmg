@@ -34,8 +34,8 @@ export default function DocumentsSection() {
           </button>
         </div>
 
-        <div className="grid lg:grid-cols-12 border border-[#DCDFE4] bg-white">
-          <aside className="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-[#DCDFE4] bg-[#F2F4F7] divide-y divide-[#DCDFE4]">
+        <div className="grid lg:grid-cols-12 border border-[#DCDFE4] bg-white print:border-0">
+          <aside className="no-print lg:col-span-4 border-b lg:border-b-0 lg:border-r border-[#DCDFE4] bg-[#F2F4F7] divide-y divide-[#DCDFE4]">
             {OFFICIAL_DOCUMENTS.map((doc, idx) => {
               const selected = doc.id === activeId;
               return (

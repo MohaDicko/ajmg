@@ -22,10 +22,12 @@ export default function App() {
       <Navbar />
 
       <main className="flex-1">
-        <Hero />
+        <div className="no-print">
+          <Hero />
+        </div>
 
         {/* Qui sommes-nous / Mandat — style éditorial PNUD */}
-        <section id="mandat" className="py-16 sm:py-20 bg-white border-b border-[#E2E4E7]">
+        <section id="mandat" className="no-print py-16 sm:py-20 bg-white border-b border-[#E2E4E7]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#0468B1] mb-2">
@@ -68,7 +70,7 @@ export default function App() {
         </section>
 
         {/* Domaines d'action — Grille PNUD "Notre Action" */}
-        <section id="actions" className="py-16 sm:py-20 bg-[#F7F7F7] border-b border-[#E2E4E7]">
+        <section id="actions" className="no-print py-16 sm:py-20 bg-[#F7F7F7] border-b border-[#E2E4E7]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
               <div className="max-w-2xl">
@@ -133,7 +135,7 @@ export default function App() {
         </section>
 
         {/* Objectifs — Tuiles inspirées des ODD (SDG) du PNUD */}
-        <section id="objectifs" className="py-16 sm:py-20 bg-white border-b border-[#E2E4E7]">
+        <section id="objectifs" className="no-print py-16 sm:py-20 bg-white border-b border-[#E2E4E7]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <div className="max-w-2xl mb-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#0468B1] mb-2">
@@ -172,13 +174,17 @@ export default function App() {
           </div>
         </section>
 
-        <GovernanceSection />
+        <div className="no-print">
+          <GovernanceSection />
+        </div>
         <DocumentsSection />
-        <AdhesionSection />
+        <div className="no-print">
+          <AdhesionSection />
+        </div>
       </main>
 
       {/* Footer institutionnel bleu profond style PNUD */}
-      <footer id="contact" className="bg-[#003B6F] text-white">
+      <footer id="contact" className="no-print bg-[#003B6F] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div>
             <div className="flex items-center gap-3 mb-4">
