@@ -30,17 +30,17 @@ export default function Hero() {
               l&apos;autonomisation des jeunes et des femmes.
             </p>
 
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
               <a
                 href="#actions"
-                className="inline-flex items-center gap-3 px-6 py-3.5 bg-[#0468B1] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#004E8A] transition-colors"
+                className="inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-[#0468B1] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#004E8A] transition-colors w-full sm:w-auto"
               >
                 <span>Découvrir nos actions</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
                 href="#textes"
-                className="inline-flex items-center gap-3 px-6 py-3.5 bg-white text-[#111111] text-xs font-bold uppercase tracking-wider hover:bg-[#F2F2F2] transition-colors"
+                className="inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-white text-[#111111] text-xs font-bold uppercase tracking-wider hover:bg-[#F2F2F2] transition-colors w-full sm:w-auto"
               >
                 <span>Textes officiels &amp; Statuts</span>
               </a>
@@ -51,52 +51,54 @@ export default function Hero() {
 
       {/* Bandeau Chiffres Clés style PNUD */}
       <div className="bg-[#F7F7F7] border-b border-[#E2E4E7]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-[#DCDFE4]">
-          <div className="py-6 sm:px-6 first:pl-0">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
-              Création officielle
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[#DCDFE4]">
+            <div className="bg-[#F7F7F7] py-5 px-4 sm:p-6">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
+                Création officielle
+              </div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
+                27 Fév. 2023
+              </div>
+              <div className="text-xs text-[#555555] mt-1">
+                Assemblée Générale Constitutive à Gao
+              </div>
             </div>
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
-              27 Fév. 2023
-            </div>
-            <div className="text-xs text-[#555555] mt-1">
-              Assemblée Générale Constitutive à Gao
-            </div>
-          </div>
 
-          <div className="py-6 px-4 sm:px-6">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
-              Membres fondateurs
+            <div className="bg-[#F7F7F7] py-5 px-4 sm:p-6">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
+                Membres fondateurs
+              </div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
+                22 Signataires
+              </div>
+              <div className="text-xs text-[#555555] mt-1">
+                Dont 17 membres au Bureau &amp; Contrôle
+              </div>
             </div>
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
-              22 Signataires
-            </div>
-            <div className="text-xs text-[#555555] mt-1">
-              Dont 17 membres au Bureau &amp; Contrôle
-            </div>
-          </div>
 
-          <div className="py-6 sm:px-6 lg:pl-6">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
-              Objectifs statutaires
+            <div className="bg-[#F7F7F7] py-5 px-4 sm:p-6">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
+                Objectifs statutaires
+              </div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
+                7 Axes majeurs
+              </div>
+              <div className="text-xs text-[#555555] mt-1">
+                Paix, éducation, cohésion &amp; développement
+              </div>
             </div>
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
-              7 Axes majeurs
-            </div>
-            <div className="text-xs text-[#555555] mt-1">
-              Paix, éducation, cohésion &amp; développement
-            </div>
-          </div>
 
-          <div className="py-6 px-4 sm:px-6">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
-              Cotisation citoyenne
-            </div>
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
-              500 FCFA
-            </div>
-            <div className="text-xs text-[#555555] mt-1">
-              Par mois (adhésion : 1 000 FCFA)
+            <div className="bg-[#F7F7F7] py-5 px-4 sm:p-6">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#0468B1] mb-1">
+                Cotisation citoyenne
+              </div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
+                500 FCFA
+              </div>
+              <div className="text-xs text-[#555555] mt-1">
+                Par mois (adhésion : 1 000 FCFA)
+              </div>
             </div>
           </div>
         </div>

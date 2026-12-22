@@ -39,21 +39,21 @@ export default function AdhesionSection() {
             contributions des partenaires, ainsi que des dons et legs.
           </p>
 
-          <div className="grid grid-cols-2 border border-[#DCDFE4] bg-[#F7F7F7] divide-x divide-[#DCDFE4] mb-8">
-            <div className="p-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 border border-[#DCDFE4] bg-[#F7F7F7] divide-y sm:divide-y-0 sm:divide-x divide-[#DCDFE4] mb-8">
+            <div className="p-5 sm:p-6">
               <span className="text-[11px] font-bold uppercase tracking-wider text-[#555555] block">
                 Frais d&apos;adhésion
               </span>
-              <span className="text-3xl font-extrabold text-[#0468B1] mt-1 block">
+              <span className="text-2xl sm:text-3xl font-extrabold text-[#0468B1] mt-1 block">
                 {ASSOCIATION.fees.adhesion}
               </span>
               <span className="text-xs text-[#555555]">Versement unique à l&apos;entrée</span>
             </div>
-            <div className="p-6">
+            <div className="p-5 sm:p-6">
               <span className="text-[11px] font-bold uppercase tracking-wider text-[#555555] block">
                 Cotisation mensuelle
               </span>
-              <span className="text-3xl font-extrabold text-[#0468B1] mt-1 block">
+              <span className="text-2xl sm:text-3xl font-extrabold text-[#0468B1] mt-1 block">
                 {ASSOCIATION.fees.monthly}
               </span>
               <span className="text-xs text-[#555555]">Par membre et par mois</span>

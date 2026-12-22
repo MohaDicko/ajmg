@@ -16,11 +16,11 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 no-print bg-white border-b border-[#E2E4E7] shadow-2xs">
       {/* Barre utilitaire supérieure façon PNUD */}
-      <div className="bg-[#003B6F] text-white text-[11px] py-1.5">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2 font-medium tracking-wide">
-            <Globe className="w-3.5 h-3.5 text-[#7CC4F8]" />
-            <span>
+      <div className="bg-[#003B6F] text-white text-[10px] sm:text-[11px] py-1.5">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+          <div className="flex items-center gap-2 font-medium tracking-wide min-w-0">
+            <Globe className="w-3.5 h-3.5 text-[#7CC4F8] shrink-0" />
+            <span className="truncate">
               {ASSOCIATION.country} • {ASSOCIATION.commune}
             </span>
           </div>
