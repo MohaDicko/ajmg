@@ -92,20 +92,32 @@ export default function App() {
               {ACTIONS.map((action) => (
                 <article
                   key={action.id}
-                  className="bg-white border border-[#E2E4E7] p-7 flex flex-col justify-between hover:border-[#0468B1] transition-colors group"
+                  className="bg-white border border-[#E2E4E7] flex flex-col justify-between hover:border-[#0468B1] transition-colors group overflow-hidden"
                 >
                   <div>
-                    <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#D12800] mb-3">
-                      {action.tag}
-                    </span>
-                    <h3 className="text-xl font-bold text-[#111111] mb-3 group-hover:text-[#0468B1] transition-colors">
-                      {action.title}
-                    </h3>
-                    <p className="text-sm text-[#4A4A4A] leading-relaxed mb-6">
-                      {action.desc}
-                    </p>
+                    {action.image && (
+                      <div className="aspect-[16/10] bg-[#EFEFEF] overflow-hidden border-b border-[#E2E4E7]">
+                        <img
+                          src={action.image}
+                          alt={action.imageAlt || action.title}
+                          loading="lazy"
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                      </div>
+                    )}
+                    <div className="p-7 pb-0">
+                      <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#D12800] mb-3">
+                        {action.tag}
+                      </span>
+                      <h3 className="text-xl font-bold text-[#111111] mb-3 group-hover:text-[#0468B1] transition-colors">
+                        {action.title}
+                      </h3>
+                      <p className="text-sm text-[#4A4A4A] leading-relaxed mb-6">
+                        {action.desc}
+                      </p>
+                    </div>
                   </div>
-                  <div className="pt-4 border-t border-[#F0F0F0]">
+                  <div className="px-7 pb-7 pt-4 border-t border-[#F0F0F0]">
                     <a
                       href="#adhesion"
                       className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#0468B1] group-hover:gap-2.5 transition-all"
@@ -169,8 +181,20 @@ export default function App() {
       <footer id="contact" className="bg-[#003B6F] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div>
-            <div className="inline-block bg-[#0468B1] px-4 py-2 font-extrabold text-xl tracking-wider mb-4">
-              {ASSOCIATION.abbr}
+            <div className="flex items-center gap-3 mb-4">
+              <img
+                src="/logo-ajmg.svg"
+                alt="Logo AJMG"
+                className="w-12 h-12 shrink-0 bg-white/10 p-1 rounded"
+              />
+              <div>
+                <div className="font-extrabold text-xl tracking-wider leading-none">
+                  {ASSOCIATION.abbr}
+                </div>
+                <div className="text-[10px] uppercase tracking-[0.2em] text-[#7CC4F8] mt-1">
+                  Gao • Mali
+                </div>
+              </div>
             </div>
             <p className="text-sm font-semibold mb-2">{ASSOCIATION.name}</p>
             <p className="text-xs text-white/75 leading-relaxed">
@@ -225,11 +249,25 @@ export default function App() {
         </div>
 
         <div className="bg-[#00284D] py-4 text-xs text-white/70">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
             <span>
               © 2023–2026 {ASSOCIATION.name} ({ASSOCIATION.abbr}) — {ASSOCIATION.motto}
             </span>
-            <span>Créée le {ASSOCIATION.createdAt} à Gao</span>
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+              <span>Créée le {ASSOCIATION.createdAt} à Gao</span>
+              <span className="hidden sm:inline opacity-40">•</span>
+              <span>
+                Conçu par{" "}
+                <a
+                  href="https://sahelmultiservices.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold text-white hover:text-[#7CC4F8] underline underline-offset-2 transition-colors"
+                >
+                  SAHEL MULTISERVICES
+                </a>
+              </span>
+            </div>
           </div>
         </div>
       </footer>

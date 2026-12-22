@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Logo officiel AJMG — Amical pour une Jeunesse Meilleure à Gao">
+  <defs>
+    <linearGradient id="ajmg-blue" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0468B1" />
+      <stop offset="100%" stop-color="#003B6F" />
+    </linearGradient>
+    <linearGradient id="ajmg-gold" x1="35" y1="24" x2="85" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD116" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Bouclier institutionnel -->
+  <path
+    d="M60 6L106 22V56C106 84.5 86.2 106.4 60 114C33.8 106.4 14 84.5 14 56V22L60 6Z"
+    fill="url(#ajmg-blue)"
+  />
+  <path
+    d="M60 11.5L100.5 25.5V56C100.5 81.4 83.2 101 60 108.2C36.8 101 19.5 81.4 19.5 56V25.5L60 11.5Z"
+    stroke="#FFFFFF"
+    stroke-opacity="0.28"
+    stroke-width="1.5"
+  />
+
+  <!-- Soleil levant du Sahel -->
+  <circle cx="60" cy="41" r="13" fill="url(#ajmg-gold)" />
+
+  <!-- Deux silhouettes / rameaux de jeunesse unie -->
+  <path
+    d="M34 59C39 49 48 45 55 48.5C49 51.5 45 56 44 62.5L34 59Z"
+    fill="#FFFFFF"
+    fill-opacity="0.92"
+  />
+  <path
+    d="M86 59C81 49 72 45 65 48.5C71 51.5 75 56 76 62.5L86 59Z"
+    fill="#FFFFFF"
+    fill-opacity="0.92"
+  />
+
+  <!-- Fleuve Niger (vagues stylisées) -->
+  <path
+    d="M28 67C36 62 45 62 53 67C61 72 70 72 78 67C83 64 88 63.5 92 65"
+    stroke="#7CC4F8"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Bandeau sigle AJMG -->
+  <rect x="26" y="75" width="68" height="20" rx="3" fill="#FFFFFF" />
+  <text
+    x="60"
+    y="89.5"
+    text-anchor="middle"
+    fill="#003B6F"
+    font-family="Inter, Arial, sans-serif"
+    font-weight="800"
+    font-size="13.5"
+    letter-spacing="1.6"
+  >
+    AJMG
+  </text>
+</svg>

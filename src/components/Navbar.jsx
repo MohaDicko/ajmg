@@ -38,22 +38,23 @@ export default function Navbar() {
 
       {/* Barre principale */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-6">
-        <a href="#accueil" className="flex items-center gap-3.5 h-full">
-          {/* Bloc emblème vertical bleu signature PNUD */}
-          <div className="bg-[#0468B1] text-white h-full px-3.5 flex flex-col justify-center items-center min-w-[68px]">
-            <span className="font-extrabold text-lg tracking-wider leading-none">
-              {ASSOCIATION.abbr}
-            </span>
-            <span className="text-[9px] uppercase tracking-[0.2em] mt-1 opacity-90">
-              GAO
-            </span>
-          </div>
-          <div className="hidden sm:block leading-tight">
-            <span className="font-bold text-sm text-[#111111] block max-w-[240px]">
+        <a href="#accueil" className="flex items-center gap-3 h-full">
+          <img
+            src="/logo-ajmg.svg"
+            alt="Logo AJMG"
+            className="w-12 h-12 sm:w-14 sm:h-14 shrink-0"
+          />
+          <div className="leading-tight">
+            <div className="flex items-center gap-2">
+              <span className="font-extrabold text-base sm:text-lg tracking-tight text-[#003B6F]">
+                {ASSOCIATION.abbr}
+              </span>
+              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#0468B1] bg-[#F0F7FC] px-2 py-0.5">
+                GAO
+              </span>
+            </div>
+            <span className="hidden sm:block font-bold text-xs text-[#111111] max-w-[260px] mt-0.5">
               {ASSOCIATION.name}
-            </span>
-            <span className="text-[11px] text-[#555555] block mt-0.5">
-              Association apolitique • {ASSOCIATION.law}
             </span>
           </div>
         </a>

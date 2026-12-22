@@ -71,6 +71,8 @@ export const ACTIONS = [
     title: "Journées de salubrité urbaine",
     desc: "Organisation de campagnes citoyennes de nettoyage et d'assainissement dans les quartiers de Gao pour un cadre de vie sain.",
     iconName: "Sparkles",
+    image: "/images/action-salubrite.jpg",
+    imageAlt: "Jeunes volontaires à Gao lors d'une journée de salubrité urbaine",
   },
   {
     id: "filles-ecole",
@@ -78,6 +80,8 @@ export const ACTIONS = [
     title: "Maintien des filles à l'école",
     desc: "Actions de sensibilisation auprès des familles et des établissements scolaires pour lutter contre le décrochage scolaire des jeunes filles.",
     iconName: "GraduationCap",
+    image: "/images/action-filles-ecole.jpg",
+    imageAlt: "Jeunes élèves filles étudiant ensemble à l'école à Gao",
   },
   {
     id: "prevention-drogue",
@@ -85,6 +89,8 @@ export const ACTIONS = [
     title: "Prévention contre les stupéfiants",
     desc: "Conférences publiques et causeries éducatives sur les dangers des drogues et stupéfiants qui fragilisent la jeunesse.",
     iconName: "ShieldAlert",
+    image: "/images/action-prevention-drogue.jpg",
+    imageAlt: "Causerie éducative et sensibilisation des jeunes à Gao",
   },
   {
     id: "solidarite",
@@ -92,6 +98,8 @@ export const ACTIONS = [
     title: "Dons aux réfugiés et démunis",
     desc: "Collectes de solidarité et appui matériel en faveur des personnes démunies, des familles vulnérables et des déplacés/réfugiés.",
     iconName: "HeartHandshake",
+    image: "/images/action-solidarite.jpg",
+    imageAlt: "Distribution de dons et solidarité communautaire à Gao",
   },
   {
     id: "culture-sport",
@@ -99,6 +107,8 @@ export const ACTIONS = [
     title: "Valorisation culturelle de Gao",
     desc: "Mise en valeur des richesses du patrimoine culturel des populations de Gao, couplée à des initiatives éducatives et sportives.",
     iconName: "Landmark",
+    image: "/images/action-culture-sport.jpg",
+    imageAlt: "Activités culturelles et sportives des jeunes à Gao",
   },
   {
     id: "agr",
@@ -106,6 +116,8 @@ export const ACTIONS = [
     title: "Activités génératrices de revenus",
     desc: "Conception de projets locaux et recherche de partenaires institutionnels pour réduire les inégalités et soutenir jeunes et femmes.",
     iconName: "Briefcase",
+    image: "/images/action-agr.jpg",
+    imageAlt: "Coopérative locale et activités économiques des jeunes et femmes à Gao",
   },
 ];
 
